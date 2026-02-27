@@ -1,12 +1,31 @@
 {
   "name": "x-mcp-server",
   "version": "1.0.0",
-  "description": "MCP server for X/Twitter API integration",
+  "description": "MCP server for X/Twitter — post tweets, pull analytics, and manage your account from Claude Code or any MCP client",
   "type": "module",
   "main": "build/index.js",
+  "bin": {
+    "x-mcp-server": "build/index.js"
+  },
+  "files": [
+    "build"
+  ],
   "scripts": {
     "build": "tsc",
+    "prepublishOnly": "npm run build",
     "start": "node build/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "twitter",
+    "x",
+    "claude",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/noahrasheta/x-mcp-server"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.27.1",
